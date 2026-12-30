@@ -1,0 +1,16 @@
+launch_status failed=16 1798615764000000000
+launch_status broken=0 1798615764000000000
+launch_status passed=121 1798615764000000000
+launch_status skipped=0 1798615764000000000
+launch_status unknown=0 1798615764000000000
+launch_time duration=654510 1798615764000000000
+launch_time min_duration=1 1798615764000000000
+launch_time max_duration=63413 1798615764000000000
+launch_time sum_duration=480392 1798615764000000000
+launch_problems product_defects=2 1798615764000000000
+launch_problems 🔶_navigation_failures=8 1798615764000000000
+launch_problems 🔴_product_defects=6 1798615764000000000
+launch_problems 🟡_network_/_api_failures=8 1798615764000000000
+launch_problems ✅_passed=121 1798615764000000000
+launch_retries retries=0 1798615764000000000
+launch_retries run=137 1798615764000000000

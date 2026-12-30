@@ -1,0 +1,4 @@
+NIFTY: support=25,130 (25130), resistance=25,160 (25160)
+BANKNIFTY: support=62,300 (62300), resistance=62,700 (62700)
+FINNIFTY: support=27,950 (27950), resistance=28,100 (28100)
+SENSEX: support=81,700 (81700), resistance=82,100 (82100)
